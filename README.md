@@ -164,7 +164,7 @@ It helps micro-entrepreneurs get better raw material prices, build trust, and au
 
 <div align="center">
   <b>Email:</b> shailendramourya17@gmail.com<br>
-  <b>Phone:</b> +91 6260042814
+  <br>[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/PHLWVAD672GSJ1)<br>
 </div>
 
 ---
