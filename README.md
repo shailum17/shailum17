@@ -164,7 +164,10 @@ It helps micro-entrepreneurs get better raw material prices, build trust, and au
 
 <div align="center">
   <b>Email:</b> shailendramourya17@gmail.com<br>
-  <br>[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/PHLWVAD672GSJ1)<br>
+  <br>
+  <a href="[https://wa.me/91XXXXXXXXXX](https://wa.me/message/PHLWVAD672GSJ1)">
+    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a><br>
 </div>
 
 ---
