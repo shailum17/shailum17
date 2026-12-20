@@ -1,28 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="216" viewBox="0 0 1024 216" role="img" aria-labelledby="title desc">
-  <title id="title">Shailendra Mourya</title>
-  <desc id="desc">Full-stack development and cybersecurity. A pulse travels along circuit traces into an SM monogram.</desc>
-  <defs>
-    <linearGradient id="bg"><stop stop-color="#171530"/><stop offset="1" stop-color="#0b1628"/></linearGradient>
-    <linearGradient id="ink"><stop stop-color="#b99aff"/><stop offset="1" stop-color="#55ecd7"/></linearGradient>
-    <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#797ca9" opacity=".3"/></pattern>
-    <style>
-      .pulse {stroke-dasharray:16 420;animation:flow 5s linear infinite}
-      @keyframes flow {to {stroke-dashoffset:-436}}
-      @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
-    </style>
-  </defs>
-  <rect width="1024" height="216" rx="20" fill="url(#bg)"/>
-  <rect x="592" width="432" height="216" rx="20" fill="url(#mesh)"/>
-  <g font-family="Verdana,Arial,sans-serif">
-    <text x="42" y="49" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="3" fill="#62e6d2">SHAILUM17   /   TECHWITHSHAILU</text>
-    <text x="38" y="119" font-weight="bold" font-size="56" letter-spacing="-2" fill="#fcfaff">Shailendra Mourya</text>
-    <text x="42" y="169" font-size="24" fill="#d0c4f8">Full-stack development · Cybersecurity</text>
-  </g>
-  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-    <path id="tracks" d="M612 108h81l42-42h57M649 161h66l23-23h54M918 80h36l30-30h35M918 136h30l24 24h47" stroke="#514f7a" stroke-width="3"/>
-    <use href="#tracks" class="pulse" stroke="#6cfce4" stroke-width="4"/>
-    <rect x="783" y="38" width="140" height="140" rx="30" fill="#161d38" stroke="url(#ink)" stroke-width="3"/>
-    <path d="M841 84h-32v24h32v24h-32M860 132V84l18 24 18-24v48" stroke="url(#ink)" stroke-width="8"/>
-  </g>
-  <g fill="#b99aff"><circle cx="612" cy="108" r="5"/><circle cx="649" cy="161" r="5"/></g>
+<svg fill="none" viewBox="0 0 800 100" width="800" height="100" xmlns="http://www.w3.org/2000/svg">
+	<foreignObject width="100%" height="100%">
+		<div xmlns="http://www.w3.org/1999/xhtml">
+			<style>
+				@keyframes gradientText {
+					0% {
+						background-position: 0% 50%;
+					}
+					50% {
+						background-position: 100% 50%;
+					}
+					100% {
+						background-position: 0% 50%;
+					}
+				}
+				.container {
+					font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+					justify-content: center;
+					margin: 0;
+					width: 100%;
+					height: 100px;
+					text-align: center;
+				}
+				h1 {
+					font-size: 50px;
+					font-weight: 700;
+					background: linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+					background-size: 200% auto;
+					background-clip: text;
+					-webkit-background-clip: text;
+					-webkit-text-fill-color: transparent;
+					animation: gradientText 3s ease infinite;
+				}
+			</style>
+			<div class="container">
+				<h1>Welcome to Shailendra's GitHub</h1>
+			</div>
+		</div>
+	</foreignObject>
 </svg>
