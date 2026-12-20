@@ -107,13 +107,13 @@ It helps micro-entrepreneurs get better raw material prices, build trust, and au
 ## 🏆 Achievements  
 
 **Trophies**  
-<img src="https://github-profile-trophy.vercel.app/?username=shailum17&theme=juicyfresh&column=7&margin-w=15&margin-h=15"/>  
+<img src="https://trophy.ryglcloud.net/?username=shailum17&theme=juicyfresh&column=7&margin-w=15&margin-h=15" alt="GitHub Profile Trophies"/>  
 
 **Contribution Streak**  
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=shailum17&theme=radical&hide_border=false" />  
 
 **Activity Graph**  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shailum17&theme=radical" alt="GitHub Activity Graph"/>  
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shailum17&theme=radical" alt="GitHub Activity Graph"/>  
 
 ---
 
